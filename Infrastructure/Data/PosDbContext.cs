@@ -4,7 +4,7 @@ using System.Text;
 using Microsoft.EntityFrameworkCore;
 
 
-namespace Infrastructure.DbContext
+namespace Infrastructure.Data
 {
     internal class PosDbContext 
     {
