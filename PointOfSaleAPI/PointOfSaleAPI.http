@@ -1,0 +1,6 @@
+@PointOfSaleAPI_HostAddress = http://localhost:5031
+
+GET {{PointOfSaleAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
