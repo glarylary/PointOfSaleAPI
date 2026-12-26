@@ -12,7 +12,5 @@ namespace PointOfSaleAPI.DomainLayer
         public string UserId { get; set; } // the user who performed the stock movement
         public Receipt? Receipt { get; set; } // optional, only for sales
         public int? ReceiptID { get; set; } // optional, only for sales
-
-        private StockMovement() { } // For EF Core
     }
 }
