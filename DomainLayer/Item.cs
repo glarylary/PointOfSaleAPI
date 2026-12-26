@@ -4,10 +4,11 @@
     {
         public int Id { get; set; }
         public string Name { get; set; }
-        public decimal Price { get; set; }
+        public long Price { get; set; }
         public int Quantity { get; set; } = 0;
-        public bool inStock { get; set; }
-        public int barcode { get; set; }
+        public bool IsAvailable { get; set; }
+        public string barcode { get; set; }
+        public int CategoryId { get; set; }
         public Category Category { get; set; }
     }
 }

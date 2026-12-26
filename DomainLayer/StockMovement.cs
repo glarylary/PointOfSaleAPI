@@ -9,7 +9,7 @@ namespace PointOfSaleAPI.DomainLayer
         public int QuantityChange { get; set; }
         public StockMovementType Type { get; set; }
         public DateTime Timestamp { get; set; }
-        public int UserId { get; set; } // the user who performed the stock movement
+        public string UserId { get; set; } // the user who performed the stock movement
         public Receipt? Receipt { get; set; } // optional, only for sales
         public int? ReceiptID { get; set; } // optional, only for sales
 

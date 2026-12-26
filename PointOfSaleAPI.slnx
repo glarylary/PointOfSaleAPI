@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="DomainLayer/DomainLayer.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
   <Project Path="PointOfSaleAPI/PointOfSaleAPI.csproj" />
 </Solution>
