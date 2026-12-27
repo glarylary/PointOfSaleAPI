@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Application/Application.csproj" Id="d12ddfe0-fe51-4156-b5ec-9de453267690" />
   <Project Path="DomainLayer/DomainLayer.csproj" />
   <Project Path="Infrastructure/Infrastructure.csproj" />
   <Project Path="PointOfSaleAPI/PointOfSaleAPI.csproj" />

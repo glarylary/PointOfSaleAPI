@@ -6,6 +6,7 @@
         public string Name { get; set; }
         public long Price { get; set; }
         public int Quantity { get; set; } = 0;
+        public int LowStockThreshold { get; set; } = 0;
         public bool IsAvailable { get; set; }
         public string barcode { get; set; }
         public int CategoryId { get; set; }
