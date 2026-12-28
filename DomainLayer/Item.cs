@@ -8,7 +8,7 @@
         public int Quantity { get; set; } = 0;
         public int LowStockThreshold { get; set; } = 0;
         public bool IsAvailable { get; set; }
-        public string barcode { get; set; }
+        public string Barcode { get; set; }
         public int CategoryId { get; set; }
         public Category Category { get; set; }
     }

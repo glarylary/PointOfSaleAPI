@@ -6,14 +6,14 @@ using System.Text;
 
 namespace Application.Interfaces
 {
-    public interface IitemRepository : IGenericRepository<Item>
+    public interface IItemRepository : IGenericRepository<Item>
     {
         Task<Item?> GetItemByBarcodeAsync(string barcode, CancellationToken ct = default);
         Task<IReadOnlyList<Item>> GetItemsByCategoryIdAsync(int categoryId, CancellationToken ct = default);
         Task<IReadOnlyList<Item>> GetAvailableItemsAsync(CancellationToken ct = default);
         Task<IReadOnlyList<Item>> GetUnavailableItemsAsync(CancellationToken ct = default);
-        Task<IReadOnlyList<Item>> GetByMultipleIDsAsync(IEnumerable<int> itemId, int categoryId, CancellationToken ct = default);
+        Task<IReadOnlyList<Item>> GetByMultipleIDsAsync(IEnumerable<int> itemId, CancellationToken ct = default);
         Task<IReadOnlyList<Item>> GetLowStockItemsAsync(CancellationToken ct = default);
-        Task<IReadOnlyList<Item>> BarCodeExistsAsync(int threshold, string barcode, CancellationToken ct = default);
+        Task<bool> BarCodeExistsAsync(string barcode, CancellationToken ct = default);
     }
 }
