@@ -23,7 +23,9 @@ namespace Infrastructure.Repositories
         {
             return await _db.StockMovements
                 .Where(sm => sm.Timestamp >= from && sm.Timestamp <= to)
+                .OrderByDescending(sm => sm.Timestamp)
                 .ToListAsync(ct);
+                
         }
 
         public async Task<IReadOnlyList<StockMovement>> GetByTypeAsync(StockMovementType type, CancellationToken ct = default)

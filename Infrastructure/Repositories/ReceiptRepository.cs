@@ -15,6 +15,7 @@ namespace Infrastructure.Repositories
         {
             return await _db.Receipts
                 .Include(r => r.ReceiptItems)
+                .ThenInclude(ri => ri.Item)
                 .FirstOrDefaultAsync(r => r.Id == id, ct);
         }
 
@@ -22,6 +23,7 @@ namespace Infrastructure.Repositories
         {
             return await _db.Receipts
                 .Where(r => r.CreatedAt >= startDate && r.CreatedAt <= endDate)
+                .OrderByDescending(r => r.CreatedAt)
                 .ToListAsync(ct);
         }
 

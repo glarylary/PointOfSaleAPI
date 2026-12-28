@@ -9,7 +9,7 @@ namespace Infrastructure.Repositories
 {
     public class GenericRepository<T>(PosDbContext db) : IGenericRepository<T> where T : class
     {
-        protected readonly PosDbContext _db;
+        protected readonly PosDbContext _db = db;
         protected readonly DbSet<T> set = db.Set<T>();
 
         public async Task<T?> GetByIdAsync(int id, CancellationToken ct = default) =>
