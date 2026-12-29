@@ -403,7 +403,7 @@ namespace Infrastructure.Migrations
                     b.HasOne("PointOfSaleAPI.DomainLayer.Category", "Category")
                         .WithMany("Items")
                         .HasForeignKey("CategoryId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Category");

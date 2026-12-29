@@ -23,6 +23,12 @@ namespace Infrastructure.Data
             builder.Entity<Item>()
                 .HasIndex(i => i.Barcode)
                 .IsUnique();
+
+            builder.Entity<Item>()
+                .HasOne(i => i.Category)
+                .WithMany(c => c.Items)
+                .HasForeignKey(i => i.CategoryId)
+                .OnDelete(DeleteBehavior.Restrict);
         }
 
 
