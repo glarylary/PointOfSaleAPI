@@ -4,7 +4,5 @@ using System.Text;
 
 namespace Application.Services
 {
-    internal class FileName
-    {
-    }
+    public class BusinessRuleException(string message) : Exception(message);
 }
