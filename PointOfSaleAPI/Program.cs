@@ -1,5 +1,7 @@
 using Application.Interfaces;
 using Infrastructure.Data;
+using Application.Services.Interfaces;
+using Application.Services.Implementation;
 using Infrastructure.Repositories;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -26,6 +28,9 @@ builder.Services.AddScoped<IItemRepository, ItemRepository>();
 builder.Services.AddScoped<IReceiptRepository, ReceiptRepository>();
 builder.Services.AddScoped<IStockMovementRepository, StockMovementRepository>();
 builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
+//services
+builder.Services.AddScoped<IStockService, StockService>();
+builder.Services.AddScoped<ISalesService, SaleService>();
 
 var app = builder.Build();
 
