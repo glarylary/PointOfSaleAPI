@@ -13,7 +13,7 @@ namespace Application.Services.Implementation
     public class SaleService(IItemRepository items,
                              IReceiptRepository receipts,
                              IStockMovementRepository movements,
-                             IUnitOfWork unitOfWork) : ISalesServices
+                             IUnitOfWork unitOfWork) : ISalesService
     {
         public async Task<ReceiptDto> CreateSaleAsync(CreateSaleRequest request, string userId,
                                          CancellationToken ct = default)

@@ -5,7 +5,7 @@ using Application.DTOs;
 
 namespace Application.Services.Interfaces
 {
-    public interface ISalesServices
+    public interface ISalesService
     {
         Task<ReceiptDto> CreateSaleAsync(CreateSaleRequest request, string userId,
                                          CancellationToken ct = default);
