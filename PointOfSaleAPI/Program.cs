@@ -31,6 +31,7 @@ builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 //services
 builder.Services.AddScoped<IStockService, StockService>();
 builder.Services.AddScoped<ISalesService, SaleService>();
+builder.Services.AddScoped<IItemService, ItemService>();
 
 var app = builder.Build();
 

@@ -32,5 +32,10 @@ namespace Infrastructure.Repositories
                                     .ToListAsync(ct);
         public async Task<bool> BarCodeExistsAsync(string barcode, CancellationToken ct = default) =>
             await set.AnyAsync(i => i.Barcode == barcode, ct);
+
+        public async Task<IReadOnlyList<Item>> GetAllWithCategoryAsync(CancellationToken ct = default) =>
+            await set.AsNoTracking()
+            .Include(i => i.Category)
+            .ToListAsync(ct);
     }
 }

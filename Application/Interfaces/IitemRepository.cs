@@ -15,5 +15,7 @@ namespace Application.Interfaces
         Task<IReadOnlyList<Item>> GetByMultipleIDsAsync(IEnumerable<int> itemId, CancellationToken ct = default);
         Task<IReadOnlyList<Item>> GetLowStockItemsAsync(CancellationToken ct = default);
         Task<bool> BarCodeExistsAsync(string barcode, CancellationToken ct = default);
+        Task<IReadOnlyList<Item>> GetAllWithCategoryAsync(CancellationToken ct = default);
+        
     }
 }
